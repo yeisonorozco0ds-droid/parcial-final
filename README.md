@@ -256,3 +256,4 @@ Para mejorar la experiencia del usuario, cuando se presione el link para ver el 
 
 Con esto tendriamos una App integrado con React Redux!
 # parcial-final
+# parcial-final
