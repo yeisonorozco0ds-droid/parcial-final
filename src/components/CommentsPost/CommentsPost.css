@@ -1,0 +1,21 @@
+.comments {
+  margin: 10px 0 30px 20px;
+  padding: 10px 15px;
+  border-left: 4px solid #303236;
+  background-color: #f4f4f4;
+}
+
+.comments h5 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #303236;
+}
+
+.comment {
+  margin-bottom: 12px;
+}
+
+.comment p {
+  margin: 4px 0 0 0;
+  color: #4d4d4d;
+}
